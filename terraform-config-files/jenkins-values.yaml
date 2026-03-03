@@ -1,0 +1,10 @@
+controller:
+  serviceType: ClusterIP
+  persistence:
+    enabled: false
+  runAsUser: 1000
+  fsGroup: 1000
+  adminPassword: admin
+  installPlugins: []
+  jcasc:
+    enabled: false
